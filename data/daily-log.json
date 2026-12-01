@@ -3208,5 +3208,35 @@
         "dev200": null
       }
     }
+  },
+  {
+    "asOf": "2026-11-30",
+    "generatedAt": "2026-12-01T16:31:34.320Z",
+    "metrics": {
+      "vix": 21.96,
+      "vixZone": "20-25：观察区间",
+      "vixPercentile10y": 77,
+      "vixFiveDayChange": -4.66,
+      "sp500TwentyDayReturn": -3.1,
+      "spyTwentyDayReturn": -3.1,
+      "tenYearYield": 4.94,
+      "twoTenSpread": 0.25
+    },
+    "latest": {
+      "vixAndSp500": {
+        "date": "2026-11-30",
+        "vix": 21.96,
+        "marketClose": 7344.73,
+        "spyReturn": 60.82
+      },
+      "nasdaqDeviation": {
+        "date": "2026-11-30",
+        "close": 27065.43,
+        "dev20": -0.52,
+        "dev60": null,
+        "dev120": null,
+        "dev200": null
+      }
+    }
   }
 ]
