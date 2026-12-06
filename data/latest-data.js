@@ -1,5 +1,5 @@
 window.MARKET_SENTIMENT_DATA = {
-  "generatedAt": "2026-12-05T08:18:22.859Z",
+  "generatedAt": "2026-12-06T08:01:27.738Z",
   "asOf": "2026-12-03",
   "dataQuality": "live",
   "nasdaqLabel": "纳指100",
