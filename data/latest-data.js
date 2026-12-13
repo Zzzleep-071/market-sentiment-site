@@ -1,5 +1,5 @@
 window.MARKET_SENTIMENT_DATA = {
-  "generatedAt": "2026-12-12T15:00:28.303Z",
+  "generatedAt": "2026-12-13T13:45:53.327Z",
   "asOf": "2026-12-11",
   "dataQuality": "live",
   "nasdaqLabel": "纳指100",
@@ -7558,14 +7558,6 @@ window.MARKET_SENTIMENT_DATA = {
       }
     ],
     "nasdaqDeviation": [
-      {
-        "date": "2026-11-20",
-        "close": 25028.98,
-        "dev20": -10.27,
-        "dev60": null,
-        "dev120": null,
-        "dev200": null
-      },
       {
         "date": "2026-11-23",
         "close": 26746.1,
