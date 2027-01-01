@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T07:08:15.020Z",
+  "generatedAt": "2027-01-01T07:30:28.382Z",
   "asOf": "2026-12-30",
   "dataQuality": "live",
   "nasdaqLabel": "纳指100",
@@ -21,8 +21,8 @@
     "vixFiveDayChange": -0.53,
     "sp500TwentyDayReturn": -1,
     "spyTwentyDayReturn": -1,
-    "tenYearYield": 5.07,
-    "twoTenSpread": 0.22
+    "tenYearYield": 5.06,
+    "twoTenSpread": 0.23
   },
   "series": {
     "vixSpy": [
